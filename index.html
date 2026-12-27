@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folio Relay · Edition studio</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><strong><i></i> Folio Relay</strong><span>Edition studio</span><button id="load">Open brief</button><input id="file" type="file" accept=".json" hidden><button id="save">Save brief ↓</button></header>
+<main>
+<section class="form"><h1>01 &nbsp; <b>Editorial brief</b></h1>
+<div id="inputs"></div>
+<label>Print palette<select id="palette"><option value="rose">Rose ink</option><option value="pond">Lagoon</option><option value="citrus">Marigold</option></select></label>
+<details open><summary>Source notes · kept private</summary>
+<label>Reference<input id="evidence"></label><label>Supporting excerpt<textarea rows="3" id="excerpt"></textarea></label></details>
+</section>
+<section class="stage">
+<div class="strip"><h2>02 &nbsp; <b>Proof</b></h2><select id="format" aria-label="Artifact"></select></div>
+<div id="board"></div>
+<div class="strip"><span id="dimensions"></span><span id="ratio"></span></div></section>
+<section class="review">
+<h2>03 &nbsp; <b>Review</b></h2>
+<div id="checks" role="status"></div>
+<p>Open each format. Compare the claim with its original source and review the description before release.</p>
+<div id="artifacts"></div>
+<fieldset><legend>Human checks</legend>
+<label><input type="checkbox" id="source">Source verified</label>
+<label><input type="checkbox" id="layout">Both layouts inspected</label>
+<label><input type="checkbox" id="access">Description checked</label>
+</fieldset>
+<button id="approve" disabled>Approve edition</button>
+<button id="download" disabled>Save selected file ↓</button>
+<button id="receipt" disabled>Save private review ↓</button>
+<p id="status" role="status">Draft · Preview all four files</p>
+</section>
+</main>
+<footer>Local workspace · Brief and review files include source notes. Keep them out of your public assets.</footer>
+<script src="pipeline.js"></script>
+<script src="app.js"></script>
+</body></html>
